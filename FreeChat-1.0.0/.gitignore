@@ -1,0 +1,6 @@
+storage/*.sqlite
+storage/*.sqlite-*
+storage/uploads/*
+!storage/uploads/.gitkeep
+storage/imports/*
+!storage/imports/.gitkeep

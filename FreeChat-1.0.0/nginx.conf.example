@@ -1,0 +1,21 @@
+# 把 root 替换成部署服务器上的目录。应用代码不依赖这个绝对路径。
+server {
+    listen 80;
+    server_name example.com;
+    root /path/to/FreeChat-1.0.0;
+    index index.php;
+
+    location / {
+        try_files $uri $uri/ /index.php?$query_string;
+    }
+
+    location ~ \.php$ {
+        include fastcgi_params;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        fastcgi_pass 127.0.0.1:9000;
+    }
+
+    location ~* ^/storage/.*\.(php|phtml|phar)$ {
+        deny all;
+    }
+}
