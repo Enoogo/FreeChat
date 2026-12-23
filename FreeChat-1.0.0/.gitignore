@@ -4,3 +4,5 @@ storage/uploads/*
 !storage/uploads/.gitkeep
 storage/imports/*
 !storage/imports/.gitkeep
+storage/import_uploads/*
+!storage/import_uploads/.gitkeep

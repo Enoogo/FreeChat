@@ -18,4 +18,9 @@ server {
     location ~* ^/storage/.*\.(php|phtml|phar)$ {
         deny all;
     }
+
+    # Keep SQLite, imported ZIP files and uploaded attachments behind the PHP media endpoint.
+    location ^~ /storage/ {
+        deny all;
+    }
 }
