@@ -6,3 +6,6 @@ storage/imports/*
 !storage/imports/.gitkeep
 storage/import_uploads/*
 !storage/import_uploads/.gitkeep
+android/.gradle/
+android/**/build/
+android/local.properties
